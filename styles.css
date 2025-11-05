@@ -1,3 +1,237 @@
-h1 {
-    color: blue
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  color: #333;
+  background-color: #fafafa;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffe400;
+}
+
+.slider {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+  margin-top: 20px; 
+}
+
+.slides {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+
+.slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+  border-radius: 10px;
+}
+
+
+.slides img {
+  transition: opacity 1s ease-in-out;
+}
+
+.intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 60px auto;           
+  padding: 20px;
+  color: #222;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #111;
+  letter-spacing: 0.5px;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+
+/* Camere */
+.rooms {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: nowrap;              
+  padding: 40px 20px;
+ 
+}
+
+.room-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.room-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.room-info h3 {
+  font-size: 1.3rem;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.price {
+  color: #444;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+
+
+
+.room-info a,
+.back-btn {
+  display: inline-block;
+  background: #222;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s ease;
+}
+
+
+
+
+.room-info a:hover,
+.back-btn:hover {
+  color: #f3ef0a;
+}
+
+
+/* detalii camera */
+.room-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  
+  align-items: start;             
+  max-width: 1100px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.room-section img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.room-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.room-text h2 {
+  color: #222;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.room-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.back-btn {
+  display: inline-block;
+  background: #222;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 20px;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s ease;
+}
+
+
+.back-btn:hover {
+  color: #e9ec07;
+}
+
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 900px) {
+  .room-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .room-section img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ======= FOOTER ======= */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 60px;
 }
